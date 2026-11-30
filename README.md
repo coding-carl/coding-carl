@@ -31,6 +31,13 @@
   <img src="https://skillicons.dev/icons?i=js,ts,python,react,nodejs,git,vscode&theme=dark" />
 </p>
 
+**AI corner men:**
+
+<p>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
+  <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logoColor=white" />
+</p>
+
 ---
 
 ### 📊 Mat time (GitHub stats)
