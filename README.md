@@ -21,7 +21,8 @@
 - 🎌 Fuel: anime, film study, and coffee
 - 🌱 Currently learning: **something cool** <!-- change me -->
 
-> *"A black belt is a white belt who never quit."*
+> *"Everybody has a plan until they get punched in the mouth."*
+> — **Mike Tyson**
 
 ---
 
