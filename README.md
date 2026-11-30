@@ -17,7 +17,7 @@
 ### 🥋 About me
 
 - 💻 I write code and train Jiu Jitsu / MMA
-- 🥋 Current belt: **White** <!-- change me -->
+- 🥋 Current belt: **Blue** 🟦
 - 🎌 Fuel: anime, film study, and coffee
 - 🌱 Currently learning: **something cool** <!-- change me -->
 
