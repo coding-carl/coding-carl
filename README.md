@@ -46,20 +46,16 @@
 
 ---
 
-<!-- MOOD BOARD (hidden until images are added)
-Paste image links from Pinterest (right-click image -> "Copy image address") into IMAGE_URL_1..3,
-then remove this comment wrapper.
-
 ### 🎌 Mood board
 
+<!-- Images from Pinterest: right-click image -> "Copy image address" to swap one -->
 <p align="center">
-  <img src="IMAGE_URL_1" width="250" />
-  <img src="IMAGE_URL_2" width="250" />
-  <img src="IMAGE_URL_3" width="250" />
+  <img src="https://i.pinimg.com/474x/3c/1d/83/3c1d83833cad5a8fac780701775210ae.jpg" width="250" />
+  <img src="https://i.pinimg.com/474x/b5/e2/d8/b5e2d8ff89d8f9989041934abd9d3d77.jpg" width="250" />
+  <img src="https://i.pinimg.com/474x/fc/2e/f8/fc2ef8327d29c1d34bf1f97b25efbf68.jpg" width="250" />
 </p>
 
 ---
--->
 
 <p align="center">
   <sub>押忍 · Oss · Keep rolling</sub>
